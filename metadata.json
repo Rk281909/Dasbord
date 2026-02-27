@@ -1,0 +1,5 @@
+{
+  "name": "Daily Income & Expense Manager",
+  "description": "A clean, modern, and responsive dashboard for tracking daily income and expenses with local storage, charts, and CSV export.",
+  "requestFramePermissions": []
+}
